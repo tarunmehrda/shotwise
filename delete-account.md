@@ -20,7 +20,18 @@ Email **[tarunmehrda@gmail.com](mailto:tarunmehrda@gmail.com?subject=Delete%20my
 
 </div>
 
-## What is deleted
+<div class="card" markdown="1" id="delete-data">
+
+## Delete some data, and keep your account
+- **A post:** in Community, tap **⋯** on your post, then **Delete this post**. The photo, caption, likes and comments on it are deleted immediately.
+- **A comment:** open the comments on a post and tap the delete button next to your comment.
+- **Everything on your phone:** **Settings → Delete all local data**.
+
+You can also email [tarunmehrda@gmail.com](mailto:tarunmehrda@gmail.com?subject=Delete%20my%20Shotwise%20data) to ask us to delete specific posts or comments. We do it within 7 days.
+
+</div>
+
+## What is deleted with your account
 - Your account (the Google email address and sign-in details)
 - Your display name
 - Every photo and caption you posted
